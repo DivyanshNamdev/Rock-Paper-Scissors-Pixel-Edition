@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Rock Paper Scissors</title>
+  <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  
+  <h1 class="main-heading"> <span class="rock-blue">Rock</span>
+  <span class="paper-yellow">Paper</span>
+<span class="scissors-green">Scissors</span></h1>
+
+  <div class="game-container">
+    <div class="choices">
+      <div class="choice" data-choice="rock">
+        <div class="icon" id="rock">
+          <img src="rock.png" alt="Rock" />
+        </div>
+        <p id="rock-p">Rock</p>
+      </div>
+      <div class="choice" data-choice="paper">
+        <div class="icon" id="paper">
+          <img src="paper.png" alt="Paper" />
+        </div>
+        <p id="paper-p">Paper</p>
+      </div>
+      <div class="choice" data-choice="scissors">
+        <div class="icon" id="scissors">
+          <img src="scissors.png" alt="Scissors" />
+        </div>
+        <p id="scissors-p">Scissors</p>
+      </div>
+    </div>
+
+    <div class="scoreboard">
+      <p>Your Score: <span id="user-score">0</span></p>
+      <p>Comp Score: <span id="comp-score">0</span></p>
+    </div>
+
+    <div id="result" class="message">Play your move!</div>
+
+    <p class="footer">Designed & Developed by- Divyansh Namdev</p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
